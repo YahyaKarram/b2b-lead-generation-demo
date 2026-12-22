@@ -1,0 +1,15 @@
+company,country,industry,employees,score,tier,contact_email,why
+Muller Maschinenbau,DE,machine building,180,100,A,a.mueller@example.de,"industry match | headcount in range (180) | target country | signals: no_crm, manual_data_entry, contact_form_only | direct contact available"
+Nordwind Logistik,DE,logistics,320,100,A,sales@example.de,"industry match | headcount in range (320) | target country | signals: no_crm, contact_form_only, multi_site | direct contact available"
+Kern Precision,DE,precision engineering,65,94,A,k.kern@example.de,"industry match | headcount in range (65) | target country | signals: manual_data_entry, job_post_for_admin | direct contact available"
+Atlas Robotics,MA,industrial automation,45,84,A,y.benali@example.ma,"industry match | headcount in range (45) | other country | signals: no_crm, manual_data_entry | direct contact available"
+Rinaldi Impianti,IT,plant engineering,95,84,A,info@example.it,"industry match | headcount in range (95) | other country | signals: no_crm, multi_site | direct contact available"
+Groupe Verdier,FR,construction,380,64,B,camille@example.fr,"industry outside profile | headcount in range (380) | target country | signals: no_crm, contact_form_only | direct contact available"
+Bergmann Umwelttechnik,CH,environmental engineering,60,57,B,reto@example.ch,industry outside profile | headcount in range (60) | target country | signals: contact_form_only | direct contact available
+Helios Energy,NL,energy,140,57,B,p.devries@example.nl,industry outside profile | headcount in range (140) | target country | signals: multi_site | direct contact available
+Vertex Automation,US,industrial automation,2400,57,B,contact@example.com,"industry match | too large, likely in-house team | other country | signals: multi_site | direct contact available"
+Cedar & Finch,US,marketing agency,30,47,B,dana@example.com,industry outside profile | headcount in range (30) | other country | signals: manual_data_entry | direct contact available
+Delta Compressors,PL,compressed air,130,47,B,adam.nowak@example.pl,industry outside profile | headcount in range (130) | other country | signals: no_crm | direct contact available
+Sahel Agro,MA,agriculture,90,47,B,hamid@example.ma,industry outside profile | headcount in range (90) | other country | signals: contact_form_only | direct contact available
+Ostwald Werkstoffe,AT,materials,12,42,C,e.ostwald@example.at,industry outside profile | too small for a first engagement | target country | signals: manual_data_entry | direct contact available
+Baltic Steel,NO,metals,210,37,C,,industry outside profile | headcount in range (210) | other country | signals: contact_form_only | no direct contact

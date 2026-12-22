@@ -1,0 +1,6 @@
+{
+  "industries": ["industrial automation", "precision engineering", "plant engineering", "machine building", "logistics"],
+  "employee_range": [20, 400],
+  "countries": ["DE", "AT", "CH", "NL", "BE", "FR"],
+  "signals": ["no_crm", "manual_data_entry", "job_post_for_admin", "contact_form_only", "multi_site"]
+}
